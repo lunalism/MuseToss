@@ -9,6 +9,10 @@
 
 `macOS 13+` · `Apple Silicon / Intel` · `Swift + AppKit + WebKit` · `MIT License`
 
+![Muse&Toss 첫 화면 미리보기](docs/preview.svg)
+
+<sub>개인정보와 실제 계좌 정보를 포함하지 않은 미리보기 이미지입니다.</sub>
+
 </div>
 
 ---
